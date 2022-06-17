@@ -44,13 +44,12 @@ Note: This page deploys to test environment
 
 2. Run the API
 
-    * Checkout code for the relevant branch for [jct_api ](https://github.com/CottageLabs/jct_api)
-
     * Check the values in settings.py
 
     * Install packages, if needed
 
       ```
+      cd journalcheckertool/api
       meteor npm install
       ```
 
@@ -66,7 +65,7 @@ Note: This page deploys to test environment
     * If meteor is not started, or it hasn't restarted, start it
 
       ```
-      cd api
+      cd journalcheckertool/api
       MONGO_URL="http://nowhere" && meteor --port 3002 --settings settings.json
       ```
 
@@ -97,6 +96,7 @@ Note: This page deploys to test environment
    * Publish the pages
 
      ```
+     cd journalcheckertool/ui
      hugo --environment staging 
      rm -r ./public/_sass 
      rm -r ./public/_includes
