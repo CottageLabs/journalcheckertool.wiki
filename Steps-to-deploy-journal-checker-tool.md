@@ -1,4 +1,3 @@
-# Steps for deploying
 ## With no automated import of autocomplete data
 
 Note: This page deploys to test environment
