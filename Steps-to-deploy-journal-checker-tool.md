@@ -3,7 +3,7 @@
 
 Note: This page deploys to test environment
 
-1. Run an autocomplete importer using [journalcheckertool's](https://github.com/CottageLabs/journalcheckertool) [importer](https://github.com/CottageLabs/journalcheckertool/tree/master/Importer), if needed
+1. Run an import using [journalcheckertool's](https://github.com/CottageLabs/journalcheckertool) [importer](https://github.com/CottageLabs/journalcheckertool/tree/master/Importer)
 
     * Create a virtual environment ( (for the first time) and activate
 
@@ -16,6 +16,7 @@ Note: This page deploys to test environment
     * Install packages
 
         ```
+        cd journalcheckertool/Importer
         pip install --upgrade -r requirements.txt	
         # pip install . 
         # not doing this anymore because importer needs to be run from the current location and not the venv
@@ -81,8 +82,7 @@ Note: This page deploys to test environment
 
       http://api.jct.cottagelabs.com/funder_language/import
 
-    * Run the importer  
-      Note: if the auto complete importer was needed to be run, this import also needs to be run
+    * Run the importer
 
       http://api.jct.cottagelabs.com/import?refresh=true
 
@@ -97,7 +97,9 @@ Note: This page deploys to test environment
    * Publish the pages
 
      ```
-     hugo --environment staging
+     hugo --environment staging 
+     rm -r ./public/_sass 
+     rm -r ./public/_includes
      ```
 
    * Restart nginx
@@ -107,5 +109,4 @@ Note: This page deploys to test environment
      ```
 
    * Check the UI is working as expected
-
 
