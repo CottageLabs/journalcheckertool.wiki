@@ -71,26 +71,31 @@ Note: This page deploys to test environment
     * Import journal data
 
       https://api.jct.cottagelabs.com/funder?refresh=true
+
       https://api.jct2.cottagelabs.com/funder?refresh=true
 
     * Import the new funder configurations from funderdb
 
       https://api.jct.cottagelabs.com/funder_config/import
+
       https://api.jct2.cottagelabs.com/funder_config/import
 
     * Import the new funder language files from funderdb
 
       https://api.jct.cottagelabs.com/funder_language/import
+
       https://api.jct2.cottagelabs.com/funder_language/import
 
     * Run the importer
 
       https://api.jct.cottagelabs.com/import?refresh=true
+
       https://api.jct2.cottagelabs.com/import?refresh=true
 
     * Run the tests
 
       https://api.jct.cottagelabs.com/test
+
       https://api.jct2.cottagelabs.com/test
 
 3. Run the UI
